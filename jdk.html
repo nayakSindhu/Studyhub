@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JDK in Java | Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        img{
+            height:20%;
+            width:50%;
+            border:1px solid black;
+        }
+    </style>
+</head>
+<body>
+<header style="background-color: #001f4d; color:white;padding:20px;text-align: center; font-size: 28px;">
+            <marquee>Study Hub - Learn C, Java, HTML & CSS!</marquee></header>
+<div class="header">
+    <h2>📚 Study Hub</h2>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="notes.html" class="active">Notes</a></li>
+            <li><a href="pdfs.html">PDFs</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="signup.html">Sign-up</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+<div class="content">
+
+<h1>JDK in Java</h1>
+<p><strong>Last Updated:</strong> 04 Oct, 2025</p>
+
+<p>
+Java Development Kit (<strong>JDK</strong>) is a cross-platform software development kit that provides tools and libraries needed to build Java-based applications and applets. It works together with the
+<strong>JVM</strong> (Java Virtual Machine) and <strong>JRE</strong> (Java Runtime Environment) as part of the core Java setup.
+</p>
+
+<p>
+The JDK includes everything required for Java development — compilers, debuggers, and other essential tools. Beginners often get confused between JRE and JDK.
+</p>
+
+<ul>
+    <li>If you only want to run Java programs, installing <strong>JRE</strong> is enough.</li>
+    <li>If you want to develop Java applications, you'll need the <strong>JDK</strong>, which includes the JRE and additional development tools.</li>
+</ul>
+
+<p><strong>JDK = JRE + Development Tools</strong></p>
+
+<h2>Versions and Editions of JDK</h2>
+<ul>
+    <li>Standard Edition (Java SE)</li>
+    <li>Enterprise Edition (Java EE)</li>
+    <li>Micro Edition (Java ME)</li>
+</ul>
+
+<h2>Contents of JDK</h2>
+<p>The JDK contains a private Java Virtual Machine (JVM) and other resources necessary for development.</p>
+
+<ul>
+    <li>Java Runtime Environment (JRE)</li>
+    <li>An interpreter/loader (<code>java</code>)</li>
+    <li>A compiler (<code>javac</code>)</li>
+    <li>An archiver (<code>jar</code>) and many more</li>
+</ul>
+
+<p>The Private Runtime in JDK contains a JVM and all the class libraries present in the production environment, as well as additional libraries useful to developers.</p>
+
+<h2>Popular JDKs</h2>
+<ul>
+    <li>Oracle JDK</li>
+    <li>OpenJDK</li>
+    <li>Azul Systems Zing</li>
+    <li>Azul Systems Zulu</li>
+    <li>IBM J9 JDK</li>
+    <li>Amazon Corretto</li>
+</ul>
+
+<h2>Setting Up JDK</h2>
+<img src="jdk1.jpg">
+<ol>
+    <li>Download the latest JDK version from <a href="https://www.oracle.com/java/technologies/downloads/">Oracle's official site</a>.</li>
+    <li>Install it and set the <code>JAVA_HOME</code> environment variable pointing to the installation directory.</li>
+    <li>Verify installation by running <code>java -version</code> in the command prompt.</li>
+</ol>
+
+<h2>Compile and Run Java Code</h2>
+<p>Example: Save the following as <code>Hello.java</code></p>
+
+<pre><code>class Hello {
+    public static void main(String[] args) {
+        System.out.println("Hello Geek!");
+    }
+}</code></pre>
+
+<p>Compile:</p>
+<pre><code>"C:\Program Files\Java\jdk-11.0.9\bin\javac.exe" Hello.java</code></pre>
+
+<p>Run:</p>
+<pre><code>java Hello
+(Output:) Hello Geek!</code></pre>
+
+<h2>Creating a .jar File</h2>
+<p>Convert <code>Hello.class</code> into a JAR:</p>
+<pre><code>"C:\Program Files\Java\jdk-11.0.9\bin\jar.exe" --create --file Hello.jar Hello.class</code></pre>
+
+<p>Run the JAR:</p>
+<pre><code>java -cp Hello.jar Hello</code></pre>
+
+<h2>Important Components of JDK</h2>
+<table border="1" cellpadding="8" cellspacing="0">
+    <tr>
+        <th>Component</th>
+        <th>Use</th>
+    </tr>
+    <tr><td>javac</td><td>Java compiler converts source code into bytecode</td></tr>
+    <tr><td>java</td><td>Java program loader</td></tr>
+    <tr><td>javap</td><td>Class file disassembler</td></tr>
+    <tr><td>javadoc</td><td>Documentation generator</td></tr>
+    <tr><td>jar</td><td>Java Archiver for managing JAR files</td></tr>
+    <tr><td>appletviewer</td><td>Debugging Java applets without a browser</td></tr>
+    <tr><td>xjc</td><td>Generates Java classes from XML schema</td></tr>
+    <tr><td>apt</td><td>Annotation-processing tool</td></tr>
+    <tr><td>jdb</td><td>Debugger</td></tr>
+    <tr><td>jmc</td><td>Java Mission Control</td></tr>
+    <tr><td>JConsole</td><td>Monitoring and Management Console</td></tr>
+    <tr><td>pack200</td><td>JAR compression tool</td></tr>
+    <tr><td>extcheck</td><td>Detects JAR file conflicts</td></tr>
+    <tr><td>idlj</td><td>IDL-to-Java compiler</td></tr>
+    <tr><td>keytool</td><td>Keystore manipulating tool</td></tr>
+    <tr><td>jstatd</td><td>JVM statistics daemon</td></tr>
+    <tr><td>jstat</td><td>JVM statistics monitoring tool</td></tr>
+    <tr><td>jshell</td><td>Interactive Java Shell (from Java 9)</td></tr>
+    <tr><td>jstack</td><td>Prints Java stack traces</td></tr>
+    <tr><td>jrunscript</td><td>Java command-line script shell</td></tr>
+    <tr><td>jhat</td><td>Java Heap Analysis Tool</td></tr>
+    <tr><td>jpackage</td><td>Generate self-contained application bundles</td></tr>
+    <tr><td>javaws</td><td>Web Start launcher for JNLP applications</td></tr>
+    <tr><td>javah</td><td>C header and stub generator</td></tr>
+    <tr><td>jarsigner</td><td>Jar signing and verification tool</td></tr>
+    <tr><td>jinfo</td><td>Configuration information (experimental)</td></tr>
+    <tr><td>javafxpackager</td><td>Package and sign JavaFX applications</td></tr>
+</table>
+
+</div>
+
+<p id="footer">
+    &copy; 2025 Study Hub | All Rights Reserved
+</p>
+
+</body>
+</html>

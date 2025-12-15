@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Elements | Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header style="background-color: #001f4d; color:white;padding:20px;text-align: center; font-size: 28px;">
+            <marquee>Study Hub - Learn C, Java, HTML & CSS!</marquee></header>
+<div class="header">
+    <h2>📚Study Hub</h2>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="notes.html" class="active">Notes</a></li>
+            <li><a href="pdfs.html">PDFs</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="signup.html">Sign-up</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+<!-- Main Content -->
+<div class="content">
+    <h1>HTML Elements</h1>
+    <p><strong>Last Updated:</strong> 07 Nov, 2025</p>
+
+    <p>
+        <strong>HTML elements</strong> are the building blocks of a webpage.
+        They define the structure and content of a web document such as
+        headings, paragraphs, images, and links.
+    </p>
+
+    <p>
+        Each HTML element usually consists of a <strong>start tag</strong>,
+        <strong>content</strong>, and an <strong>end tag</strong>.
+    </p>
+
+    <pre>
+&lt;p class="text"&gt;Hello World&lt;/p&gt;
+    </pre>
+
+    <ul>
+        <li>Every element begins with an opening tag and ends with a closing tag.</li>
+        <li>Elements may contain text, attributes, or nested elements.</li>
+        <li>Some elements are self-closing (e.g., <code>&lt;br&gt;</code>, <code>&lt;img&gt;</code>).</li>
+        <li>The browser reads elements to render the webpage.</li>
+        <li>Proper nesting ensures valid and accessible HTML.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Example: HTML Elements</h2>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+
+&lt;head&gt;
+    &lt;title&gt;HTML Elements&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+    &lt;p&gt;Welcome to GeeksforGeeks!&lt;/p&gt;
+&lt;/body&gt;
+
+&lt;/html&gt;
+    </pre>
+
+    <hr>
+
+    <h2>Syntax of HTML Element</h2>
+    <pre>
+&lt;tagname&gt; Your content... &lt;/tagname&gt;
+    </pre>
+
+    <hr>
+
+    <h2>Some Key Points About HTML Elements</h2>
+
+    <h3>1. Syntax</h3>
+    <ul>
+        <li>Opening tag marks the start: <code>&lt;tagname&gt;</code></li>
+        <li>Closing tag marks the end: <code>&lt;/tagname&gt;</code></li>
+        <li>Content lies between the tags</li>
+    </ul>
+
+    <h3>2. Case Sensitivity</h3>
+    <ul>
+        <li>HTML tags are not case-sensitive</li>
+        <li><code>&lt;B&gt;</code> and <code>&lt;b&gt;</code> work the same</li>
+        <li>Best practice: use lowercase tags</li>
+    </ul>
+
+    <hr>
+
+    <h2>Nested HTML Elements</h2>
+    <p>
+        Nested HTML elements occur when one element is placed inside another.
+        This creates a hierarchical structure for better organization.
+    </p>
+
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+
+&lt;head&gt;
+    &lt;title&gt;HTML Elements&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body style="text-align: center"&gt;
+    &lt;h1&gt;GeeksforGeeks&lt;/h1&gt;
+    &lt;p&gt;Computer science portal&lt;/p&gt;
+&lt;/body&gt;
+
+&lt;/html&gt;
+    </pre>
+
+    <p>
+        Here, the <code>&lt;html&gt;</code> tag contains the
+        <code>&lt;head&gt;</code> and <code>&lt;body&gt;</code> tags,
+        making them nested elements.
+    </p>
+
+    <hr>
+
+    <h2>Necessary to Add an End Tag</h2>
+    <p>
+        For non-empty HTML elements, forgetting the closing tag may cause
+        browsers to auto-correct the structure.
+    </p>
+
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+
+&lt;head&gt;
+    &lt;title&gt;HTML Elements&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+    &lt;h2&gt;Welcome To GeeksforGeeks&lt;/h2&gt;
+    &lt;p&gt;Hi Geeks!
+&lt;/body&gt;
+
+&lt;/html&gt;
+    </pre>
+
+    <p>
+        Browsers may automatically add the missing closing tag,
+        but it is best practice to always write it explicitly.
+    </p>
+
+    <hr>
+
+    <h2>HTML Empty Elements</h2>
+    <p>
+        HTML empty elements do not have any content and do not require a closing tag.
+    </p>
+
+    <ul>
+        <li><code>&lt;br&gt;</code></li>
+        <li><code>&lt;hr&gt;</code></li>
+        <li><code>&lt;img&gt;</code></li>
+        <li><code>&lt;input&gt;</code></li>
+        <li><code>&lt;link&gt;</code></li>
+    </ul>
+
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+
+&lt;head&gt;
+    &lt;title&gt;Empty HTML Elements&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+    &lt;h2&gt;Welcome To GfG&lt;/h2&gt;
+    &lt;br /&gt;
+    &lt;p&gt;Hello Geeks.&lt;/p&gt;
+&lt;/body&gt;
+
+&lt;/html&gt;
+    </pre>
+
+    <hr>
+
+    <h2>Block-Level and Inline Elements</h2>
+    <p>
+        HTML elements are divided into block-level and inline elements
+        based on how they appear on the webpage.
+    </p>
+
+    <h3>1. Block-Level Elements</h3>
+    <p>
+        Block-level elements start on a new line and take full width.
+    </p>
+
+    <ul>
+        <li><code>&lt;div&gt;</code></li>
+        <li><code>&lt;p&gt;</code></li>
+        <li><code>&lt;h1&gt; to &lt;h6&gt;</code></li>
+        <li><code>&lt;ul&gt;, &lt;ol&gt;</code></li>
+        <li><code>&lt;table&gt;</code></li>
+        <li><code>&lt;form&gt;</code></li>
+        <li><code>&lt;section&gt;, &lt;article&gt;, &lt;nav&gt;, &lt;footer&gt;</code></li>
+    </ul>
+
+    <h3>2. Inline Elements</h3>
+    <p>
+        Inline elements do not start on a new line and take only required width.
+    </p>
+
+    <ul>
+        <li><code>&lt;span&gt;</code></li>
+        <li><code>&lt;a&gt;</code></li>
+        <li><code>&lt;img&gt;</code></li>
+        <li><code>&lt;strong&gt;, &lt;b&gt;</code></li>
+        <li><code>&lt;em&gt;, &lt;i&gt;</code></li>
+        <li><code>&lt;br&gt;</code></li>
+        <li><code>&lt;input&gt;</code></li>
+    </ul>
+</div>
+
+<!-- Footer -->
+<footer id="footer">
+    &copy; 2025 Study Hub | All Rights Reserved
+</footer>
+
+</body>
+</html>

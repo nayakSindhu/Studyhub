@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Semantics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header style="background-color: #001f4d; color:white;padding:20px;text-align: center; font-size: 28px;">
+            <marquee> Study Hub - Learn C, Java, HTML & CSS!</marquee></header>
+            <div class="header">
+    <h2>📚 Study Hub</h2>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="notes.html" class="active">Notes</a></li>
+            <li><a href="pdfs.html">PDFs</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="signup.html">Sign-up</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+    <h1>HTML5 Semantics</h1>
+    <p><strong>Last Updated:</strong> 08 Nov, 2025</p>
+
+    <p>
+        HTML5 introduced semantic elements that clearly describe their purpose in human and machine-readable language.
+        Unlike non-semantic elements, semantic elements convey meaning about their content.
+    </p>
+
+    <hr>
+
+    <h2>1. The &lt;article&gt; Tag</h2>
+    <p>Used for content that stands alone and can be independently distributed or reused.</p>
+    <pre>
+&lt;article&gt;
+    &lt;h1&gt;GeeksforGeeks&lt;/h1&gt;
+    &lt;p&gt;A Computer Science portal for geeks.&lt;/p&gt;
+&lt;/article&gt;
+    </pre>
+
+    <h2>2. The &lt;aside&gt; Tag</h2>
+    <p>Content aside from the main content, like sidebars or callouts.</p>
+    <pre>
+&lt;aside&gt;
+    &lt;h4&gt;GeeksforGeeks&lt;/h4&gt;
+    &lt;p&gt;A Computer Science platform where you can learn programming.&lt;/p&gt;
+&lt;/aside&gt;
+    </pre>
+
+    <h2>3. The &lt;details&gt; and &lt;summary&gt; Tags</h2>
+    <p>&lt;details&gt; allows collapsible content. &lt;summary&gt; defines the visible heading.</p>
+    <pre>
+&lt;details&gt;
+    &lt;summary&gt;GeeksforGeeks&lt;/summary&gt;
+    &lt;p&gt;Learn programming with articles and quizzes.&lt;/p&gt;
+&lt;/details&gt;
+    </pre>
+
+    <h2>4. The &lt;figure&gt; and &lt;figcaption&gt; Tags</h2>
+    <p>Used together to display images or illustrations with captions.</p>
+    <pre>
+&lt;figure&gt;
+    &lt;img src="4.jpg" alt="gfg" style="width:20%" /&gt;
+    &lt;figcaption&gt;GeeksforGeeks Logo&lt;/figcaption&gt;
+&lt;/figure&gt;
+    </pre>
+
+    <h2>5. The &lt;header&gt; Tag</h2>
+    <p>Defines the header section of a page or section.</p>
+    <pre>
+&lt;header&gt;
+    &lt;h1&gt;GeeksforGeeks&lt;/h1&gt;
+    &lt;p&gt;A Computer Science portal&lt;/p&gt;
+&lt;/header&gt;
+    </pre>
+
+    <h2>6. The &lt;footer&gt; Tag</h2>
+    <p>Contains footer content such as contact info or copyright details.</p>
+    <pre>
+&lt;footer&gt;
+    &lt;p&gt;Posted by: GeeksforGeeks&lt;/p&gt;
+    &lt;p&gt;Contact: &lt;a href="https://www.geeksforgeeks.org/"&gt;geeksforgeeks.org&lt;/a&gt;&lt;/p&gt;
+&lt;/footer&gt;
+    </pre>
+
+    <h2>7. The &lt;main&gt; Tag</h2>
+    <p>Defines the main content of a document; should be unique per page.</p>
+    <pre>
+&lt;main&gt;
+    &lt;article&gt;&lt;h1&gt;Rashtrapati Bhavan&lt;/h1&gt;&lt;/article&gt;
+    &lt;article&gt;&lt;h1&gt;The White House&lt;/h1&gt;&lt;/article&gt;
+&lt;/main&gt;
+    </pre>
+
+    <h2>8. The &lt;section&gt; Tag</h2>
+    <p>Defines distinct sections of a page, like Introduction, Contact, or Details.</p>
+    <pre>
+&lt;section&gt;&lt;h1&gt;Data Structure&lt;/h1&gt;&lt;/section&gt;
+&lt;section&gt;&lt;h1&gt;Algorithm&lt;/h1&gt;&lt;/section&gt;
+    </pre>
+
+    <h2>9. The &lt;nav&gt; Tag</h2>
+    <p>Defines a navigation bar or menu containing links.</p>
+    <pre>
+&lt;nav&gt;
+    &lt;a href="/home/"&gt;Home&lt;/a&gt; |
+    &lt;a href="/about-us/"&gt;About Us&lt;/a&gt;
+&lt;/nav&gt;
+    </pre>
+
+    <h2>10. The &lt;mark&gt; Tag</h2>
+    <p>Used to highlight or mark text.</p>
+    <pre>
+&lt;p&gt;GeeksforGeeks is a &lt;mark&gt;Computer Science&lt;/mark&gt; portal.&lt;/p&gt;
+    </pre>
+
+    <hr>
+
+    <h2>Best Practices for Semantic HTML</h2>
+    <ul>
+        <li>Use semantic elements instead of overusing <code>&lt;div&gt;</code> for better clarity.</li>
+        <li>Organize content logically to reflect meaning and hierarchy.</li>
+        <li>Validate HTML with tools like <a href="https://validator.w3.org/">W3C HTML Validator</a> to ensure proper semantic usage.</li>
+    </ul>
+<p if="footer">&copy; 2025 Study Hub | All Rights Reserved</p>
+</body>
+</html>

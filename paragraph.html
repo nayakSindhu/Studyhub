@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Paragraphs</title>
+</head>
+<body>
+ <header style="background-color: #001f4d; color:white;padding:20px;text-align: center; font-size: 28px;">
+            <marquee>Study Hub - Learn C, Java, HTML & CSS!</marquee></header>         
+<div class="header">
+    <h2>📚Study Hub</h2>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="notes.html">Notes</a></li>
+            <li><a href="pdfs.html">PDFs</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="signup.html">Sign-up</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+    <h1>HTML Paragraphs</h1>
+    <p><strong>Last Updated:</strong> 07 Nov, 2025</p>
+
+    <p>
+        A paragraph in HTML is a block of text enclosed within the <code>&lt;p&gt;</code> tag.
+        It helps divide content into readable sections on a webpage.
+    </p>
+
+    <ul>
+        <li>Adds space before and after the paragraph for visual separation.</li>
+        <li>Breaks text into a distinct block for easy reading.</li>
+        <li>By default, paragraphs are displayed as <code>block</code> elements.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Basic Paragraph Example</h2>
+    <pre>
+&lt;p&gt;A Computer Science portal for geeks.&lt;/p&gt;
+&lt;p&gt;It contains well written, well thought articles.&lt;/p&gt;
+    </pre>
+
+    <h2>Paragraph Behavior</h2>
+    <p>HTML compresses multiple spaces and line breaks within a paragraph into a single space or line. Use CSS or <code>&lt;pre&gt;</code> to preserve formatting.</p>
+    <pre>
+&lt;p&gt;
+    This paragraph has multiple lines.
+    But HTML reduces them to a single line,
+    omitting the carriage returns.
+&lt;/p&gt;
+
+&lt;p&gt;
+    This paragraph has multiple spaces.
+    But HTML reduces them all to a single space.
+&lt;/p&gt;
+    </pre>
+
+    <h2>The &lt;br&gt; Tag</h2>
+    <p>
+        Use the <code>&lt;br&gt;</code> tag to create a line break without starting a new paragraph.
+    </p>
+    <pre>
+&lt;p&gt;
+    This paragraph has multiple&lt;br&gt;lines.
+    But HTML reduces them&lt;br&gt;to a single line.
+&lt;/p&gt;
+    </pre>
+
+    <h2>The &lt;hr&gt; Tag</h2>
+    <p>
+        The <code>&lt;hr&gt;</code> tag creates a horizontal rule or line to visually separate content.
+    </p>
+    <pre>
+&lt;h1&gt;Welcome to My Website&lt;/h1&gt;
+&lt;p&gt;GeeksforGeeks provides computer science resources.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Another paragraph after the horizontal rule.&lt;/p&gt;
+    </pre>
+
+    <h2>Align Attribute</h2>
+    <p>
+        The <code>align</code> attribute was used to align paragraphs (left, center, right), but it is deprecated in HTML5. Use CSS instead.
+    </p>
+    <pre>
+&lt;p align="center"&gt;Welcome Geeks&lt;/p&gt;
+&lt;p align="left"&gt;A Computer Science portal for geeks.&lt;/p&gt;
+&lt;p align="right"&gt;It contains well written, well thought articles.&lt;/p&gt;
+    </pre>
+
+    <h2>Important Notes & Best Practices</h2>
+    <ul>
+        <li><strong>Avoid nested paragraphs:</strong> Do not place one &lt;p&gt; inside another.</li>
+        <li><strong>Use &lt;p&gt; for text only:</strong> For images, tables, or other elements, use &lt;img&gt;, &lt;table&gt;, &lt;div&gt;, etc.</li>
+        <li>To preserve spaces and line breaks exactly, use the <code>&lt;pre&gt;</code> tag instead of <code>&lt;p&gt;</code>.</li>
+        <li>For styling (alignment, spacing, font), use CSS rather than deprecated attributes.</li>
+    </ul>
+<p id="footer">&copy; 2025 Study Hub | All Rights Reserved</p>
+</body>
+</html>

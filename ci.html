@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>C Programming Notes | Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header style="background-color: #001f4d; color:white;padding:20px;text-align: center; font-size: 28px;">
+            <marquee>Study Hub - Learn C, Java, HTML & CSS!</marquee></header>
+
+    <header class="header">
+        <h1>📚 Study Hub</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="notes.html" class="active">Notes</a></li>
+                <li><a href="pdfs.html">PDFs</a></li>
+                <li><a href="videos.html">Videos</a></li>
+                <li><a href="quizzes.html">Quizzes</a></li>  
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="signup.html">Sign-up</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+        <section>
+            <h1>Concept 1: Tokens in C</h1>
+            <p>Tokens are the <strong>fundamental building blocks</strong> of any C program. Without tokens, a program cannot be interpreted or executed by the compiler. Essentially, tokens are the <strong>smallest meaningful units</strong> of a program that the compiler recognizes as separate elements.</p>
+            <p>Understanding tokens thoroughly is essential because loops, functions, conditionals, arrays, and strings are all constructed using tokens.</p>
+
+            <h2>Types of Tokens</h2>
+            <ul>
+                <li><strong>Keywords:</strong> Reserved words like <code>int</code>, <code>float</code>, <code>if</code>, etc.</li>
+                <li><strong>Identifiers:</strong> Names given by the programmer to variables, functions, arrays.</li>
+                <li><strong>Constants:</strong> Fixed values that do not change (integers, floats, characters, strings).</li>
+                <li><strong>Operators:</strong> Symbols for computation: arithmetic, logical, relational, assignment, bitwise.</li>
+                <li><strong>Punctuators:</strong> Symbols used to structure code: <code>;</code>, <code>{}</code>, <code>[]</code>, etc.</li>
+                <li><strong>Strings & Characters:</strong> Character and string literals.</li>
+            </ul>
+
+            <h3>Example:</h3>
+            <pre><code>int sum = a + b;  // int=keyword, sum=identifier, =operator, a=identifier, +operator, b=identifier, ;punctuator</code></pre>
+        </section>
+
+        <!-- 2. Loops Concept -->
+        <section>
+            <h1>Concept 2: Loops in C</h1>
+            <p>Loops allow repeated execution of a block of code based on a condition. They help avoid code repetition.</p>
+
+            <h2>Types of Loops</h2>
+            <ul>
+                <li><strong>for loop:</strong> When number of iterations is known.</li>
+                <li><strong>while loop:</strong> Executes as long as condition is true.</li>
+                <li><strong>do-while loop:</strong> Executes at least once, then checks condition.</li>
+            </ul>
+
+            <h3>For Loop Example</h3>
+            <pre><code>for(int i=0; i<5; i++) {
+    printf("%d\n", i);
+}</code></pre>
+
+            <h3>While Loop Example</h3>
+            <pre><code>int i=0;
+while(i<5) {
+    printf("%d\n", i);
+    i++;
+}</code></pre>
+
+            <h3>Do-While Loop Example</h3>
+            <pre><code>int i=0;
+do {
+    printf("%d\n", i);
+    i++;
+} while(i<5);</code></pre>
+
+            <h3>Nested Loops Example</h3>
+            <pre><code>for(int i=1;i<=3;i++){
+    for(int j=1;j<=3;j++){
+        printf("%d ", j);
+    }
+    printf("\n");
+}</code></pre>
+        </section>
+
+        <!-- 3. Functions Concept -->
+        <section>
+            <h1>Concept 3: Functions in C</h1>
+            <p>Functions are reusable blocks of code that perform specific tasks. They improve modularity, readability, and maintainability.</p>
+
+            <h2>Syntax:</h2>
+            <pre><code>return_type function_name(parameters){
+    // code
+    return value;
+}</code></pre>
+
+            <h2>Example:</h2>
+            <pre><code>int add(int a, int b){
+    return a+b;
+}
+
+int main(){
+    int sum = add(5, 10);
+    printf("%d", sum);
+    return 0;
+}</code></pre>
+
+            <h2>Types of Functions</h2>
+            <ul>
+                <li>Built-in functions (printf(), scanf(), strlen(), etc.)</li>
+                <li>User-defined functions</li>
+                <li>Recursive functions</li>
+            </ul>
+
+            <h2>Benefits of Functions</h2>
+            <ul>
+                <li>Code reusability</li>
+                <li>Better organization and readability</li>
+                <li>Ease of debugging and testing</li>
+            </ul>
+        </section>
+
+        <!-- 4. Conditional Statements -->
+        <section>
+            <h1>Concept 4: Conditional Statements</h1>
+            <p>Conditional statements allow a program to make decisions based on conditions.</p>
+
+            <h2>If Statement</h2>
+            <pre><code>if(a > b){
+    printf("a is greater");
+}</code></pre>
+
+            <h2>If-Else Statement</h2>
+            <pre><code>if(a > b){
+    printf("a is greater");
+} else {
+    printf("b is greater");
+}</code></pre>
+
+            <h2>Switch Statement</h2>
+            <pre><code>switch(choice){
+    case 1:
+        printf("Option 1");
+        break;
+    case 2:
+        printf("Option 2");
+        break;
+    default:
+        printf("Invalid choice");
+}</code></pre>
+        </section>
+
+        <!-- 5. Arrays -->
+        <section>
+            <h1>Concept 5: Arrays in C</h1>
+            <p>Arrays store multiple elements of the same type in contiguous memory locations.</p>
+
+            <h2>Example:</h2>
+            <pre><code>int marks[5] = {90,85,78,92,88};
+printf("%d", marks[0]); // Access first element</code></pre>
+
+            <h2>Multi-dimensional Arrays:</h2>
+            <pre><code>int matrix[2][3] = { {1,2,3}, {4,5,6} };</code></pre>
+        </section>
+
+        <!-- 6. Strings -->
+        <section>
+            <h1>Concept 6: Strings in C</h1>
+            <p>Strings are arrays of characters terminated by null character '\0'.</p>
+
+            <h2>Example:</h2>
+            <pre><code>char name[20] = "Alice";
+printf("%s", name);</code></pre>
+
+            <h2>Common String Functions:</h2>
+            <ul>
+                <li>strlen() - length of string</li>
+                <li>strcpy() - copy string</li>
+                <li>strcat() - concatenate strings</li>
+                <li>strcmp() - compare strings</li>
+            </ul>
+        </section>
+
+        <!-- 7. Operators -->
+        <section>
+            <h1>Concept 7: Operators in C</h1>
+            <ul>
+                <li>Arithmetic: +, -, *, /, %</li>
+                <li>Relational: ==, !=, >, <, >=, <=</li>
+                <li>Logical: &&, ||, !</li>
+                <li>Assignment: =, +=, -=, *=, /=</li>
+                <li>Bitwise: &, |, ^, ~, <<, >></li>
+                <li>Increment/Decrement: ++, --</li>
+            </ul>
+        </section>
+
+        <!-- 8. Pointers -->
+        <section>
+            <h1>Concept 8: Pointers in C</h1>
+            <p>Pointers are <strong>variables that store the memory address</strong> of another variable. Instead of holding a value directly, a pointer holds the location in memory where the value is stored. Pointers are a powerful feature of C because they allow:</p>
+    <ul>
+        <li>Direct memory access and manipulation</li>
+        <li>Efficient array and string handling</li>
+        <li>Dynamic memory allocation</li>
+        <li>Passing large structures or arrays to functions without copying</li>
+    </ul>
+
+    <h2>Pointer Syntax</h2>
+    <p>To declare a pointer, use the <code>*</code> symbol:</p>
+    <pre><code>datatype *pointer_name;</code></pre>
+
+    <h2>Example:</h2>
+    <pre><code>int a = 10;        // normal variable
+int *ptr = &a;      // pointer storing address of a
+printf("Value of a: %d\n", a);      // prints 10
+printf("Address of a: %p\n", &a);   // prints memory address of a
+printf("Value using pointer: %d\n", *ptr); // prints 10
+</code></pre>
+
+    <h2>Pointer Operators</h2>
+    <ul>
+        <li><code>&</code> → Returns the address of a variable</li>
+        <li><code>*</code> → Dereferences the pointer to access the value at the address</li>
+    </ul>
+
+    <h2>Important Notes:</h2>
+    <ul>
+        <li>Pointers must be initialized before dereferencing, otherwise it can cause undefined behavior.</li>
+        <li>Pointer arithmetic can be used to traverse arrays efficiently.</li>
+        <li>Null pointers (<code>NULL</code>) are used to indicate that a pointer points to nothing.</li>
+    </ul>
+</section>
+            <pre><code>int a = 10;
+int *ptr = &a;
+printf("%d", *ptr); // prints 10</code></pre>
+            <ul>
+                <li>* dereferences pointer</li>
+                <li>& gets address</li>
+            </ul>
+        </section>
+
+        <!-- 9. Structures -->
+<section>
+    <h1>Concept 9: Structures in C</h1>
+    <p>Structures in C are <strong>user-defined data types</strong> that allow grouping of variables of different data types under a single name. They are particularly useful when you want to handle complex data that has multiple attributes, such as information about a student, an employee, or a book.</p>
+
+    <h2>Definition and Syntax</h2>
+    <p>The general syntax for defining a structure is:</p>
+    <pre><code>struct structure_name {
+    datatype member1;
+    datatype member2;
+    ...
+};</code></pre>
+
+    <h2>Example: Defining a Structure</h2>
+    <pre><code>struct Student {
+    int id;
+    char name[50];
+    float marks;
+};</code></pre>
+
+    <h2>Declaring Structure Variables</h2>
+    <pre><code>struct Student s1, s2;</code></pre>
+    <p>Here, <code>s1</code> and <code>s2</code> are variables of type <code>struct Student</code> that can store id, name, and marks for individual students.</p>
+
+    <h2>Accessing Structure Members</h2>
+    <p>Use the <code>dot (.)</code> operator to access members of a structure:</p>
+    <pre><code>s1.id = 101;
+strcpy(s1.name, "Alice");
+s1.marks = 95.5;
+
+printf("ID: %d\n", s1.id);
+printf("Name: %s\n", s1.name);
+printf("Marks: %.2f\n", s1.marks);</code></pre>
+
+    <h2>Nested Structures</h2>
+    <p>Structures can also contain other structures:</p>
+    <pre><code>struct Date {
+    int day;
+    int month;
+    int year;
+};
+
+struct Student {
+    int id;
+    char name[50];
+    float marks;
+    struct Date dob;  // nested structure
+};</code></pre>
+
+    <h2>Why Use Structures?</h2>
+    <ul>
+        <li>Group related data under a single name.</li>
+        <li>Organize complex data more efficiently.</li>
+        <li>Make programs easier to read and maintain.</li>
+        <li>Allow passing multiple data items to functions easily.</li>
+    </ul>
+
+    <h2>Common Errors</h2>
+    <ul>
+        <li>Forgetting the semicolon after the structure definition.</li>
+        <li>Accessing structure members incorrectly (use dot operator, not arrow for normal variables).</li>
+        <li>Copying structure data directly without assignment or memory functions.</li>
+    </ul>
+
+    <h2>Best Practices</h2>
+    <ul>
+        <li>Use meaningful structure names.</li>
+        <li>Initialize structure members properly before use.</li>
+        <li>Use typedef with structures for cleaner code:</li>
+    </ul>
+    <pre><code>typedef struct Student {
+    int id;
+    char name[50];
+    float marks;
+} Student;
+
+Student s1;</code></pre>
+
+    <h2>Real-World Analogy</h2>
+    <p>Think of a structure as a <strong>form or record</strong>. Each field in the form (like Name, Age, Marks) is a member of the structure. The structure lets you collect all related information in one place.</p>
+</section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>&copy; 2025 Study Hub | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

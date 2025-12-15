@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JDK vs JRE vs JVM | Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header style="background-color: #001f4d; color:white;padding:20px;text-align: center; font-size: 28px;">
+            <marquee>Study Hub - Learn C, Java, HTML & CSS!</marquee></header>
+<div class="header">
+    <h2>📚 Study Hub</h2>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="notes.html" class="active">Notes</a></li>
+            <li><a href="pdfs.html">PDFs</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="signup.html">Sign-up</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+<div class="content">
+
+<h1>Differences Between JDK, JRE and JVM</h1>
+
+<p>
+<strong>JDK (Java Development Kit)</strong> provides tools and libraries to develop Java applications.<br>
+<strong>JRE (Java Runtime Environment)</strong> provides the libraries and JVM needed to run Java programs.<br>
+<strong>JVM (Java Virtual Machine)</strong> executes the compiled Java bytecode.
+</p>
+
+<hr>
+
+<h2>JDK (Java Development Kit)</h2>
+<p>
+<a href="jdk.html">JDK </a>is a software development kit used to build Java applications. It contains the JRE
+and a set of development tools.
+</p>
+
+<ul>
+    <li>Includes compiler (<code>javac</code>), debugger, <code>jar</code>, and <code>javadoc</code></li>
+    <li>Allows compiling and running Java programs</li>
+    <li>Required by developers</li>
+</ul>
+
+<h3>Components of JDK</h3>
+<ul>
+    <li>JRE (JVM + libraries)</li>
+    <li>Development tools</li>
+</ul>
+
+<hr>
+
+<h2>JRE (Java Runtime Environment)</h2>
+<p>
+<a href="jre.html"> JRE</a> provides an environment to run Java programs but does not include development tools.
+</p>
+
+<ul>
+    <li>Contains JVM and standard libraries</li>
+    <li>Used only for running Java applications</li>
+    <li>Platform dependent</li>
+</ul>
+
+<hr>
+
+<h2>JVM (Java Virtual Machine)</h2>
+<p>
+JVM is the core execution engine of Java responsible for converting bytecode into
+machine-specific instructions.
+</p>
+
+<ul>
+    <li>Manages memory and garbage collection</li>
+    <li>Ensures platform independence</li>
+    <li>Uses JIT compiler for better performance</li>
+</ul>
+
+<hr>
+
+<h2>JDK vs JRE vs JVM</h2>
+
+<table border="1" cellpadding="8" cellspacing="0">
+    <tr>
+        <th>Aspect</th>
+        <th>JDK</th>
+        <th>JRE</th>
+        <th>JVM</th>
+    </tr>
+    <tr>
+        <td>Purpose</td>
+        <td>Develop Java applications</td>
+        <td>Run Java applications</td>
+        <td>Execute compiled Java bytecode</td>
+    </tr>
+    <tr>
+        <td>Includes</td>
+        <td>JRE + Development Tools (compiler, debugger, jar, javadoc)</td>
+        <td>JVM + Standard Libraries</td>
+        <td>ClassLoader, JIT Compiler, Garbage Collector</td>
+    </tr>
+    <tr>
+        <td>Platform Dependency</td>
+        <td>Platform-specific (Windows, Linux, macOS)</td>
+        <td>Platform-specific (depends on OS)</td>
+        <td>JVM is OS-specific; bytecode is platform-independent</td>
+    </tr>
+    <tr>
+        <td>Use Case</td>
+        <td>Writing, compiling, and debugging Java code</td>
+        <td>Running compiled Java applications</td>
+        <td>Converting bytecode to machine instructions at runtime</td>
+    </tr>
+    <tr>
+        <td>Required By</td>
+        <td>Developers</td>
+        <td>End-users / systems to run Java apps</td>
+        <td>Both JDK and JRE</td>
+    </tr>
+</table>
+
+</div>
+
+<p id="footer">
+    &copy; 2025 Study Hub | All Rights Reserved
+</p>
+
+</body>
+</html>

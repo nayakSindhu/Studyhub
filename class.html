@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Classes and Objects in Java | Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        img{
+            height:50%;
+            width:50%;
+            border:1px solid black;
+        }
+    </style>
+</head>
+<body>
+<header style="background-color: #001f4d; color:white;padding:20px;text-align: center; font-size: 28px;">
+            <marquee>Study Hub - Learn C, Java, HTML & CSS!</marquee></header>
+<header class="header">
+    <h2>📚 Study Hub</h2>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="notes.html" class="active">Notes</a></li>
+            <li><a href="pdfs.html">PDFs</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>  
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="signup.html">Sign-up</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <h1 class="section-title">Classes and Objects in Java</h1>
+
+    <section>
+        <h2>Introduction</h2>
+        <p>In Java, classes and objects form the foundation of Object-Oriented Programming (OOP). They help model real-world entities and organize code in a structured way.</p>
+        <ul>
+            <li><strong>Class:</strong> A blueprint used to create objects that share common properties and behavior.</li>
+            <li><strong>Object:</strong> An instance of a class representing a specific entity.</li>
+        </ul>
+        <p>For example, <em>Dog</em> is a class, <em>Tommy</em> is an object of that class.</p>
+    </section>
+    <img src="c3.jpg">
+
+    <section>
+        <h2>Java Class</h2>
+        <p>A class is a blueprint that defines data and behavior for objects. It groups related fields and methods in a single unit.</p>
+        <ul>
+            <li>Acts as a template to create objects with shared structure.</li>
+            <li>Does not occupy memory for fields until instantiation.</li>
+            <li>Can contain fields, methods, constructors, nested classes, and interfaces.</li>
+        </ul>
+
+        <h3>Example:</h3>
+        <pre>
+class Student {
+    int id;
+    String n;
+
+    public Student(int id, String n) {
+        this.id = id;
+        this.n = n;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Student s1 = new Student(10, "Alice");
+        System.out.println(s1.id);
+        System.out.println(s1.n);
+    }
+}
+        </pre>
+        <p><strong>Output:</strong></p>
+        <pre>
+10
+Alice
+        </pre>
+    </section>
+
+    <section>
+        <h2>Java Objects</h2>
+        <p>An object is an instance of a class created to access its data and operations.</p>
+        <ul>
+            <li><strong>State:</strong> Values stored in fields.</li>
+            <li><strong>Behavior:</strong> Actions defined through methods.</li>
+            <li><strong>Identity:</strong> Distinguishes one object from another.</li>
+        </ul>
+    <img src="c4.jpg">
+        <h3>Object Instantiation</h3>
+        <p>Creating an object is known as instantiation. All instances of a class share structure and behavior while storing different state 
+        values.</p>
+ <img src="c2.jpg">
+        <h3>Declaration:</h3>
+
+<code>Dog tuffy;</code>
+
+<p>This only declares a reference. The object is not created and the reference holds null.</p>
+
+        <h3>Initialization:</h3>
+
+<code>tuffy = new Dog("Tuffy", "Papillon", 5, "White");</code><br>
+<img src="c1.jpg">
+        <h3>Example:</h3>
+        <pre>
+public class Dog {
+
+    String name;
+    String breed;
+    int age;
+    String color;
+
+    public Dog(String name, String breed, int age, String color) {
+        this.name = name;
+        this.breed = breed;
+        this.age = age;
+        this.color = color;
+    }
+
+    public String getName() { return name; }
+    public String getBreed() { return breed; }
+    public int getAge() { return age; }
+    public String getColor() { return color; }
+
+    @Override
+    public String toString() {
+        return "Name is: " + name
+             + "\nBreed age and color are: "
+             + breed + " " + age + " " + color;
+    }
+
+    public static void main(String[] args) {
+        Dog tuffy = new Dog("tuffy", "papillon", 5, "white");
+        System.out.println(tuffy);
+    }
+}
+        </pre>
+        <p><strong>Output:</strong></p>
+        <pre>
+Name is: tuffy
+Breed age and color are: papillon 5 white
+        </pre>
+    </section>
+
+    <section>
+        <h2>Initialize Object Using Methods</h2>
+        <pre>
+public class Geeks {
+
+    static String name;
+    static float price;
+
+    static void set(String n, float p) {
+        name = n;
+        price = p;
+    }
+
+    static void get() {
+        System.out.println("Software name is: " + name);
+        System.out.println("Software price is: " + price);
+    }
+
+    public static void main(String[] args) {
+        Geeks.set("Visual Studio", 0.0f);
+        Geeks.get();
+    }
+}
+        </pre>
+        <p><strong>Output:</strong></p>
+        <pre>
+Software name is: Visual Studio
+Software price is: 0.0
+        </pre>
+    </section>
+
+    <section>
+        <h2>Ways to Create Objects in Java</h2>
+        <ol>
+            <li><strong>Using new Keyword:</strong> Directly creates a new object.<br>
+                <code>Test t = new Test();</code>
+            </li>
+            <li><strong>Using Reflection:</strong> Dynamic object creation.<br>
+                Example code omitted for brevity.
+            </li>
+            <li><strong>Using clone() Method:</strong> Creates a copy of an existing object.<br>
+                Example code omitted for brevity.
+            </li>
+            <li><strong>Using Deserialization:</strong> Reads object state from a file.<br>
+                Example code omitted for brevity.
+            </li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Other Notes</h2>
+        <ul>
+            <li>One reference can point to multiple objects at different times.</li>
+            <li>Anonymous objects are created without reference for one-time operations.</li>
+        </ul>
+        <p>Example of anonymous object usage:</p>
+        <pre>
+new Dog("Max", "Labrador", 3, "Black").getName();
+        </pre>
+    </section>
+
+    <p id="footer">&copy; 2025 Study Hub</p>
+
+</body>
+</html>

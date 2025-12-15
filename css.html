@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Tutorial | Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .diagram {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .diagram img {
+            max-width: 100%;
+            height: auto;
+        }
+        img{
+            height:300px;
+            width:400px;
+            border:1px solid black;
+        }
+   
+    </style>
+</head>
+<body>
+<header style="background-color: #001f4d; color:white;padding:20px;text-align: center; font-size: 28px;">
+            <marquee>Study Hub - Learn C, Java, HTML & CSS!</marquee></header>
+<div class="header">
+    <h2>📚Study Hub</h2>
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="notes.html">Notes</a></li>
+            <li><a href="pdfs.html">PDFs</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="signup.html">Sign-up</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+<div class="container">
+    <h1>CSS Introduction</h1>
+
+    <p>
+    CSS (Cascading Style Sheets) is a language designed to simplify the process of making web pages presentable. It allows you to apply styles to HTML documents by prescribing colors, fonts, spacing, and positioning.
+    </p>
+
+    <p>The main advantages are the separation of content (HTML) and styling (CSS). The same CSS rules can be used across all pages without rewriting them. HTML uses tags, and CSS uses rule sets. CSS styles are applied to HTML elements using selectors.</p>
+    <img src="cssi.jpg">
+    <h2>CSS Syntax</h2>
+        <p>The CSS syntax defines how CSS rules are written so that browsers can interpret and apply them to HTML elements.</p>
+        <ul>
+            <li><a href="syntax.html">More About CSS Syntax. </a></li>
+        </ul>
+
+    <h2>Understanding Cascading</h2>
+    <p>Cascading in CSS refers to the way styles are applied to elements when multiple rules target the same element. It determines which CSS rule takes priority based on importance, specificity, and source order.</p>
+
+    <ul>
+        <li>CSS follows a hierarchy: Inline, Internal, External styles.</li>
+        <li>Specificity decides which selector has more weight.</li>
+        <li>Later rules override earlier ones if they have equal priority.</li>
+    </ul>
+
+    <h2>CSS Selector</h2>
+    <p>A CSS <a href="selector.html">selector</a> is a pattern used to target HTML elements so that specific styles can be applied to them. Selectors allow developers to select elements by tag name, class, ID, attributes, state, or position.</p>
+
+    <ul>
+        <li>Selectors can target elements by tag, class, or ID.</li>
+        <li>Combinators allow selecting elements based on hierarchy or sibling relationships.</li>
+        <li>Attribute selectors target elements with specific attributes or values.</li>
+        <li>Pseudo-classes style elements in a particular state (e.g., <code>:hover</code>, <code>:first-child</code>).</li>
+        <li>Pseudo-elements style specific parts of an element (e.g., <code>::first-letter</code>, <code>::after</code>).</li>
+        <li>Advanced selectors like <code>:not()</code> or <code>:nth-child()</code> allow precise and complex selection.</li>
+    </ul>
+
+    <p>Efficient use of selectors leads to clean, maintainable, and scalable CSS.</p>
+
+    <h2>Working of CSS</h2>
+    <p>CSS works by applying styles to HTML elements, transforming a plain web page into a visually appealing layout. It works with the browser to match styles to elements, calculate their positions, and display them on the screen.</p>
+
+    <div class="diagram">
+        <img src="css-parse.png" alt="CSS Workflow Diagram">
+    </div>
+
+    <ol>
+        <li><strong>Load HTML:</strong> Browser requests the HTML file from the server and receives it as text.</li>
+        <li><strong>Parse HTML:</strong> Browser reads and tokenizes HTML, converting tags into nodes for the DOM tree.</li>
+        <li><strong>Build DOM:</strong> The parsed HTML elements form the DOM structure representing all page elements and hierarchy.</li>
+        <li><strong>Load CSS:</strong> Browser loads CSS files when it finds a <code>&lt;link&gt;</code> or <code>&lt;style&gt;</code> tag. External CSS is render-blocking.</li>
+        <li><strong>Parse CSS:</strong> CSS is parsed into the CSSOM (CSS Object Model).</li>
+        <li><strong>Compute Styles (Match + Cascade):</strong> Browser matches CSS rules to DOM elements and calculates final styles.</li>
+        <li><strong>Build Render Tree:</strong> Combines DOM + CSSOM to create the Render Tree including visible elements.</li>
+        <li><strong>Layout (Reflow):</strong> Calculates the exact position and size of each element on the page.</li>
+        <li><strong>Paint:</strong> Converts render tree elements into actual pixels, drawing colors, borders, text, and images.</li>
+        <li><strong>Display (Compositing):</strong> Browser combines painted layers into the final image displayed on the screen.</li>
+    </ol>
+
+    <h2>Advantages of CSS</h2>
+    <ul>
+        <li>Simplifies web design and maintenance.</li>
+        <li>Enhances website performance and user experience.</li>
+        <li>Supports responsive and adaptive designs for all devices.</li>
+    </ul>
+
+    <h2>Why CSS?</h2>
+    <ul>
+        <li><strong>Saves Time:</strong> Write CSS once and reuse it across multiple HTML pages.</li>
+        <li><strong>Easy Maintenance:</strong> Change the style globally with a single modification.</li>
+        <li><strong>Search Engine Friendly:</strong> Clean coding technique improves readability for search engines.</li>
+        <li><strong>Superior Styles:</strong> Offers a wider array of attributes compared to HTML.</li>
+        <li><strong>Offline Browsing:</strong> CSS can store web applications locally using an offline cache.</li>
+    </ul>
+</div>
+
+<footer>
+    <p id="footer">© 2025 Study Hub | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

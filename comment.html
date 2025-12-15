@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>HTML Comments | Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+\<style>
+        pre {
+            background-color: #e8f5e9;
+            padding: 10px;
+            border-left: 5px solid #590ed3;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <header style="background-color: #001f4d; color:white;padding:20px;text-align: center; font-size: 28px;">
+            <marquee>Study Hub - Learn C, Java, HTML & CSS!</marquee></header>
+<div class="header">
+    <h2>📚Study Hub</h2>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="notes.html" class="active">Notes</a></li>
+            <li><a href="pdfs.html">PDFs</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>  
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="signup.html">Sign-up</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+<div class="container">
+    <h1>HTML Comments</h1>
+    <p><strong>Last Updated:</strong> 07 Nov, 2025</p>
+
+    <p>
+        <strong>HTML comments</strong> are used to add notes or explanations in the HTML code
+        that are <em>not displayed</em> by the browser.
+    </p>
+
+    <ul>
+        <li>They help document the code.</li>
+        <li>They make HTML easier to understand and maintain.</li>
+        <li>Comments are ignored by web browsers.</li>
+    </ul>
+
+    <p>
+        To add a comment, use the syntax:
+        <code>&lt;!-- your comment here --&gt;</code>
+    </p>
+
+    <hr>
+
+    <h2>Basic Example of HTML Comment</h2>
+    <pre>
+&lt;!-- This is a comment and will not be displayed on the webpage --&gt;
+&lt;p&gt;This is visible text.&lt;/p&gt;
+    </pre>
+    <p>
+        The text written inside <code>&lt;!--</code> and <code>--&gt;</code>
+        does not appear on the webpage.
+    </p>
+
+    <hr>
+    <h2>Different Ways to Add Comments in HTML</h2>
+    <p>There are two main ways to write comments in HTML: <strong>single-line</strong> and <strong>multi-line</strong> comments.</p>
+
+    <hr>
+    <h3>Single-Line and Inline Comments</h3>
+    <p>Single-line and inline comments are used to add short notes within the code without affecting how the webpage appears.</p>
+    <pre>
+&lt;html&gt;
+&lt;body&gt;
+
+    &lt;!-- This is heading tag --&gt;
+    &lt;h1&gt;GeeksforGeeks&lt;/h1&gt;
+
+    &lt;!-- This is single line comment --&gt;
+    &lt;h2&gt;This is &lt;!-- given for --&gt; single line comment&lt;/h2&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+    <p>
+        The comments are visible only in the source code.
+        Inline comments inside the <code>&lt;h2&gt;</code> tag do not affect the displayed text.
+    </p>
+
+    <hr>
+    <h3>Multi-Line Comments and Hidden Code Sections</h3>
+    <p>
+        Multi-line comments allow developers to write detailed explanations
+        or temporarily disable blocks of HTML code.
+    </p>
+    <pre>
+&lt;html&gt;
+&lt;body&gt;
+
+    &lt;!-- This is
+         heading tag --&gt;
+    &lt;h1&gt;GeeksforGeeks&lt;/h1&gt;
+
+    &lt;!-- This is
+         multi-line
+         comment --&gt;
+    &lt;h2&gt;This is multi-line comment&lt;/h2&gt;
+
+    &lt;!--
+    &lt;button style="font-family: Sans-serif;"&gt;
+        Click Me
+    &lt;/button&gt;
+    --&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+    <p>
+        The commented-out <code>&lt;button&gt;</code> element will not appear on the webpage
+        because it is inside an HTML comment.
+    </p>
+
+    <hr>
+    <h2>Keyboard Shortcut for HTML Comments</h2>
+    <ul>
+        <li><strong>Windows:</strong> Ctrl + /</li>
+        <li><strong>Mac:</strong> Command + /</li>
+    </ul>
+
+    <hr>
+    <h2>Uses of HTML Comments</h2>
+    <ul>
+        <li><strong>Code Organization:</strong> Makes large code easier to navigate.</li>
+        <li><strong>Collaboration:</strong> Helps team members understand the code.</li>
+        <li><strong>Debugging:</strong> Temporarily disable HTML elements.</li>
+        <li><strong>Documentation:</strong> Notes for future reference.</li>
+    </ul>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p id="footer">© 2025 Study Hub | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

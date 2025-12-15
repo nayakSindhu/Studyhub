@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Links | Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header style="background-color: #001f4d; color:white;padding:20px;text-align: center; font-size: 28px;">
+            <marquee>Study Hub - Learn C, Java, HTML & CSS!</marquee></header>
+<div class="header">
+    <h2>📚Study Hub</h2>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="notes.html" class="active">Notes</a></li>
+            <li><a href="pdfs.html">PDFs</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="signup.html">Sign-up</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+<div class="content">
+    <h1>HTML Links (Hyperlinks)</h1>
+
+    <p>
+        HTML Links, or Hyperlinks, are used to connect one web page to another.
+        They allow users to navigate easily between pages, websites, or sections within the same page.
+    </p>
+
+    <ul>
+        <li>Defined using the <code>&lt;a&gt;</code> (anchor) tag.</li>
+        <li>The <code>href</code> attribute specifies the destination URL.</li>
+        <li>Links can open in the same tab or a new tab using the <code>target</code> attribute.</li>
+        <li>Links can be applied to text, images, buttons, or files.</li>
+        <li>Common attributes include <code>href</code>, <code>title</code>, <code>target</code>, and <code>download</code>.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Basic Link Example</h2>
+    <pre>
+&lt;p&gt;Click on the following link:&lt;/p&gt;
+&lt;a href="https://www.geeksforgeeks.org/"&gt;GeeksforGeeks&lt;/a&gt;
+    </pre>
+
+    <p>By default, links appear as:</p>
+    <ul>
+        <li>Unvisited link: underlined and blue.</li>
+        <li>Visited link: underlined and purple.</li>
+        <li>Active link: underlined and red.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Target Attribute</h2>
+    <p>The <code>target</code> attribute specifies where to open the linked document.</p>
+    <pre>
+&lt;a href="https://www.geeksforgeeks.org/" target="_blank"&gt;Open in new tab&lt;/a&gt;
+&lt;a href="https://www.geeksforgeeks.org/" target="_self"&gt;Open in same tab&lt;/a&gt;
+&lt;a href="https://www.geeksforgeeks.org/" target="_top"&gt;Open in full window&lt;/a&gt;
+&lt;a href="https://www.geeksforgeeks.org/" target="_parent"&gt;Open in parent frame&lt;/a&gt;
+    </pre>
+
+    <p><strong>Target Attribute Description:</strong></p>
+    <ul>
+        <li><code>_blank</code>: Opens the link in a new window or tab.</li>
+        <li><code>_self</code>: Opens the link in the same frame/window (default).</li>
+        <li><code>_parent</code>: Opens the link in the parent frame.</li>
+        <li><code>_top</code>: Opens the link in the full body of the window.</li>
+        <li><code>framename</code>: Opens the link in a specified frame.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Linking Different HTML Elements</h2>
+    <p>Links can be applied to text, images, buttons, email addresses, phone numbers, or downloadable files.</p>
+    <pre>
+&lt;a href="image.jpg"&gt;&lt;img src="image.jpg" alt="Image"&gt;&lt;/a&gt;
+
+&lt;a href="mailto:someone@example.com"&gt;Send Email&lt;/a&gt;
+
+&lt;a href="tel:+1234567890"&gt;Call Now&lt;/a&gt;
+
+&lt;a href="https://www.example.com/"&gt;&lt;button&gt;Visit Example&lt;/button&gt;&lt;/a&gt;
+
+&lt;a href="file.pdf" download&gt;Download File&lt;/a&gt;
+
+&lt;a href="https://www.example.com/" title="Visit Example"&gt;Link Text&lt;/a&gt;
+    </pre>
+</div>
+
+<footer id="footer">
+    &copy; 2025 Study Hub | All Rights Reserved
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Syntax | Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        .example {
+            margin: 20px 0;
+        }
+
+        .example h3 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .box {
+            border: 1px solid black;
+            padding: 10px;
+            margin: 5px 0;
+        }
+        #header {
+            background-color: lightgray;
+            padding: 5px;
+        }
+        img{
+            height: 300px;
+            width: 400px;
+            border:1px solid black;
+        }
+    </style>
+</head>
+<body>
+<header style="background-color: #001f4d; color:white;padding:20px;text-align: center; font-size: 28px;">
+            <marquee>Study Hub - Learn C, Java, HTML & CSS!</marquee></header>
+<div class="header">
+    <h2>📚Study Hub</h2>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="notes.html">Notes</a></li>
+            <li><a href="pdfs.html">PDFs</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="signup.html">Sign-up</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+<div class="container">
+    <h1>CSS Syntax</h1>
+    <p>The CSS syntax defines how CSS rules are written so that browsers can interpret and apply them to HTML elements.</p>
+    <img src="csss.jpg">
+
+    <div class="example">
+        <h2>CSS Rule Structure</h2>
+        <p>A CSS rule consists of a selector and a declaration block:</p>
+        <ul>
+            <li><strong>Selector:</strong> Targets the HTML element, e.g., <code>h1</code>.</li>
+            <li><strong>Declaration Block:</strong> Enclosed in curly braces <code>{ }</code>, contains one or more declarations.</li>
+            <li><strong>Property:</strong> Style attribute, e.g., <code>color</code>.</li>
+            <li><strong>Value:</strong> Defines the setting, e.g., <code>blue</code>.</li>
+        </ul>
+        <pre><code>h1 {
+    color: blue;
+    font-size: 24px;
+}
+
+p {
+    color: green;
+    font-size: 16px;
+}</code></pre>
+        <p>Example explanation:</p>
+        <ul>
+            <li><code>h1</code>: All headings are blue and 24px font size.</li>
+            <li><code>p</code>: All paragraphs are green and 16px font size.</li>
+        </ul>
+    </div>
+
+    <div class="example">
+        <h2>Selectors in CSS</h2>
+        <p>CSS offers several types of selectors:</p>
+
+        <h3>1. Universal Selector</h3>
+        <pre><code>* {
+    margin: 0;
+    padding: 0;
+}</code></pre>
+
+        <h3>2. Type Selector</h3>
+        <pre><code>h1 {
+    font-family: Arial, sans-serif;
+}</code></pre>
+
+        <h3>3. Class Selector</h3>
+        <pre><code>.box {
+    border: 1px solid black;
+    padding: 10px;
+}</code></pre>
+        <div class="box">This is a box class</div>
+
+        <h3>4. ID Selector</h3>
+        <pre><code>#header {
+    background-color: lightgray;
+}</code></pre>
+        <div id="header">Header section</div>
+    </div>
+
+    <div class="example">
+        <h2>Declaration Block</h2>
+        <p>Each declaration consists of a property and a value:</p>
+        <ul>
+            <li><strong>Properties:</strong> color, background-color, font-size, margin, padding</li>
+            <li><strong>Values:</strong> Specify the style like color names, px, %, etc.</li>
+        </ul>
+    </div>
+
+    <div class="example">
+        <h2>Grouping & Nesting</h2>
+        <h3>Grouping</h3>
+        <pre><code>h1, h2, h3 {
+    color: darkblue;
+}</code></pre>
+
+        <h3>Nesting</h3>
+        <pre><code>ul li {
+    list-style-type: square;
+}</code></pre>
+    </div>
+
+    <div class="example">
+        <h2>Pseudo-classes & Pseudo-elements</h2>
+        <h3>Pseudo-class example</h3>
+        <pre><code>a:hover {
+    color: green;
+}</code></pre>
+        <a href="#" style="display:inline-block;">Hover over me</a>
+
+        <h3>Pseudo-element example</h3>
+        <pre><code>p::first-line {
+    font-weight: bold;
+}</code></pre>
+        <p><span style="font-weight:bold;">This first line is bold.</span> Rest is normal.</p>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p id="footer">&copy; 2025 Study Hub | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

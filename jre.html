@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Java JRE | Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .section-title{
+            text-align: left;
+        }
+        img{
+            width:20%;
+            height:30%;
+        }
+    </style>
+</head>
+<body>
+<header style="background-color: #001f4d; color:white;padding:20px;text-align: center; font-size: 28px;">
+            <marquee>Study Hub - Learn C, Java, HTML & CSS!</marquee></header>
+<header class="header">
+    <h2>📚 Study Hub</h2>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="notes.html" class="active">Notes</a></li>
+            <li><a href="pdfs.html">PDFs</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>  
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="signup.html">Sign-up</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+    <h1 class="section-title">Java Runtime Environment (JRE)</h1>
+
+    <section>
+        <p>
+            Java Runtime Environment (JRE) is an open-access software distribution that includes a Java class library, specific tools, and a separate JVM. In Java, it’s one of the main components of the Java Development Kit (JDK).
+        </p>
+        <p>
+            It provides the environment required to run Java programs. Java source code is first compiled into Java bytecode. To run this bytecode on any platform, you need the JRE. The JRE handles tasks such as loading classes, checking memory access, and accessing system resources. It acts as a software layer on top of the operating system to make Java programs platform-independent.
+        </p>
+    </section>
+
+    <section>
+        <h2>Components of Java JRE</h2>
+        <h3>Integration Libraries</h3>
+        <ul>
+            <li>Java Database Connectivity (JDBC)</li>
+            <li>Java Naming, Interface Definition Language (IDL)</li>
+            <li>Directory Interface (JNDI)</li>
+            <li>Remote Method Invocation (RMI)</li>
+            <li>Remote Method Invocation Over Internet Inter-Orb Protocol (RMI-IIOP)</li>
+            <li>Scripting</li>
+            <li>JVM</li>
+        </ul>
+        <img src="jvmjre.jpg">
+
+        <h3>User Interface Libraries</h3>
+        <ul>
+            <li>Swing, Java 2D, Abstract Window Toolkit (AWT)</li>
+            <li>Accessibility, Image I/O, Print Service, Sound, Drag and Drop (DnD)</li>
+            <li>Input Methods</li>
+        </ul>
+
+        <h3>Base Libraries</h3>
+        <ul>
+            <li>Lang and util libraries (Collections, Concurrency Utilities, Logging, Regular Expressions, etc.)</li>
+            <li>Other base libraries (JMX, JNI, Math, Networking, I/O, Security, XML Processing, etc.)</li>
+        </ul>
+
+        <h3>Deployment Technologies</h3>
+        <ul>
+            <li>Java Web Start, Deployment, Java Plug-in</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Working of JRE</h2>
+        <p>The JRE interacts with the JDK to provide a runtime environment for Java programs. Its architecture consists of:</p>
+        <ul>
+            <li><strong>ClassLoader:</strong> Dynamically loads classes when needed. Three types are loaded during JVM initialization: Bootstrap, Extensions, and System class loaders.</li>
+            <li><strong>Bytecode Verifier:</strong> Ensures code format and integrity before passing it to the interpreter.</li>
+            <li><strong>Interpreter:</strong> Executes Java bytecode on the underlying machine.</li>
+        </ul>
+    </section>
+<h3>How does JRE works with JDK?</h3>
+<img src="jre1.jpg">
+<p>JRE has an object of JVM with it, development tools, and library classes. To understand the working of Java Runtime Environment let us see an example of a simple Java program that prints  "GeeksForGeeks". </p>
+    <section>
+        <h2>Example Program</h2>
+        <pre>
+// Java class
+class GFG {
+    public static void main(String[] args) {
+        System.out.println("GeeksForGeeks");
+    }
+}
+        </pre>
+        <p><strong>Output:</strong> GeeksForGeeks</p>
+        <p>
+            After compiling, the Java compiler generates a <code>.class</code> file containing bytecode. Bytecode is platform-independent and runs on all devices with JRE installed.
+        </p>
+    </section>
+
+    <section>
+        <h2>Difference Between JVM, JRE, and JDK</h2>
+        <ul>
+            <li><strong>JVM:</strong> Java Virtual Machine, used to run Java bytecode. Java programs are WORA (Write Once, Run Anywhere).</li>
+            <li><strong>JRE:</strong> Java Runtime Environment, contains class libraries for running Java programs.</li>
+            <li><strong>JDK:</strong> Java Development Kit, contains JRE along with compiler, debugger, and development tools.</li>
+        </ul>
+    </section>
+
+
+    <p id="footer">&copy; 2025 Study Hub</p>
+
+</body>
+</html>

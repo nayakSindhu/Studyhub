@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Images | Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header style="background-color: #001f4d; color:white;padding:20px;text-align: center; font-size: 28px;">
+            <marquee>Study Hub - Learn C, Java, HTML & CSS!</marquee></header>
+<div class="header">
+    <h2>📚Study Hub</h2>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="notes.html">Notes</a></li>
+            <li><a href="pdfs.html">PDFs</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="signup.html">Sign-up</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+<div class="content">
+    <h1>HTML Images</h1>
+
+    <p>
+        The HTML <code>&lt;img&gt;</code> tag is used to embed an image in web pages.
+        It creates a placeholder for the image, defined by attributes like <code>src</code>, 
+        <code>width</code>, <code>height</code>, and <code>alt</code>. The tag does not require a closing tag.
+    </p>
+
+    <ul>
+        <li>Insert images via a full URL (absolute path) or a relative file path.</li>
+        <li>Images enhance visual appeal, navigation, and user engagement.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Basic Image Example</h2>
+    <pre>
+&lt;img src="https://media.geeksforgeeks.org/wp-content/uploads/20210915115837/gfg3-300x300.png" 
+     alt="GFG image" /&gt;
+    </pre>
+
+    <p><strong>Attributes:</strong></p>
+    <ul>
+        <li><code>src</code>: Path or URL of the image.</li>
+        <li><code>alt</code>: Alternative text describing the image, used for accessibility and when image fails to load.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Setting Image Size</h2>
+    <pre>
+&lt;img src="image.png" alt="Logo" width="300" height="300" /&gt;
+    </pre>
+    <p>The <code>width</code> and <code>height</code> attributes control the displayed size of the image in pixels.</p>
+
+    <hr>
+
+    <h2>Adding a Title to an Image</h2>
+    <pre>
+&lt;img src="image.png" alt="Logo" width="200" height="200" title="Logo of GeeksforGeeks" /&gt;
+    </pre>
+    <p>The <code>title</code> attribute shows a tooltip when hovering over the image.</p>
+
+    <hr>
+
+    <h2>Styling Images</h2>
+    <pre>
+&lt;img src="image.png" alt="Logo" width="200" height="200" border="5" /&gt;
+    </pre>
+    <p>The <code>border</code> attribute adds a visible outline around the image. Modern styling is recommended via CSS.</p>
+
+    <hr>
+
+    <h2>Image Alignment</h2>
+    <pre>
+&lt;img src="image.png" alt="Logo" align="right" /&gt;
+    </pre>
+    <p>Align images horizontally using <code>align="left"</code>, <code>"right"</code>, or <code>"center"</code>. CSS is the preferred method in modern HTML.</p>
+
+    <hr>
+
+    <h2>Using Images as Links</h2>
+    <pre>
+&lt;a href="https://www.geeksforgeeks.org/"&gt;
+    &lt;img src="image.png" alt="Logo" /&gt;
+&lt;/a&gt;
+    </pre>
+    <p>Wrapping an image in an <code>&lt;a&gt;</code> tag makes it clickable and directs users to the URL in <code>href</code>.</p>
+
+    <hr>
+
+    <h2>Adding Animated Images</h2>
+    <pre>
+&lt;img src="smiley.gif" alt="smiley" style="width:200px; height:200px;" /&gt;
+    </pre>
+    <p>Use GIFs to add animations. Inline styles control the displayed size.</p>
+
+    <hr>
+
+    <h2>Common Image Formats</h2>
+    <table border="1" cellpadding="5">
+        <tr>
+            <th>S.No.</th>
+            <th>Format</th>
+            <th>Description</th>
+            <th>Extension</th>
+        </tr>
+        <tr><td>1</td><td>PNG</td><td>Portable Network Graphics</td><td>.png</td></tr>
+        <tr><td>2</td><td>JPEG</td><td>Joint Photographic Experts Group</td><td>.jpg, .jpeg, .jfif, .pjpeg, .pjp</td></tr>
+        <tr><td>3</td><td>SVG</td><td>Scalable Vector Graphics</td><td>.svg</td></tr>
+        <tr><td>4</td><td>GIF</td><td>Graphics Interchange Format</td><td>.gif</td></tr>
+        <tr><td>5</td><td>ICO</td><td>Microsoft Icon</td><td>.ico, .cur</td></tr>
+        <tr><td>6</td><td>APNG</td><td>Animated Portable Network Graphics</td><td>.apng</td></tr>
+    </table>
+
+    <hr>
+
+    <h2>Tips for Using Images Effectively</h2>
+    <ul>
+        <li>Optimize image sizes for performance.</li>
+        <li>Use descriptive <code>alt</code> text for accessibility.</li>
+        <li>Make images responsive using <code>srcset</code> and CSS.</li>
+        <li>Maintain aspect ratios to avoid stretching images.</li>
+        <li>Respect copyrights and use images legally.</li>
+    </ul>
+</div>
+
+<!-- Footer -->
+<footer id="footer">
+    &copy; 2025 Study Hub | All Rights Reserved
+</footer>
+
+</body>
+</html>
